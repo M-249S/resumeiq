@@ -6,7 +6,7 @@
 bandit==1.9.4
 flake8==7.5.0
 iniconfig==2.3.1
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 mccabe==0.7.0
 mdurl==0.1.2
 pluggy==1.7.0
